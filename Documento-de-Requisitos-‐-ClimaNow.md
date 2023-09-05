@@ -3,7 +3,7 @@
 ## Introdução
 O documento de requisitos do ClimaNow descreve os requisitos funcionais e não funcionais do aplicativo de previsão do tempo. O objetivo deste documento é definir claramente as funcionalidades, as interfaces e os critérios de desempenho necessários para o desenvolvimento bem-sucedido do ClimaNow.
 
-### 1. Requisitos Funcionais
+## 1. Requisitos Funcionais
 
 ### 1.1 Acompanhar a Previsão do Tempo
 O aplicativo deve permitir que os usuários pesquisem e acompanhem a previsão do tempo para qualquer localização no mundo.
